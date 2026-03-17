@@ -76,3 +76,126 @@ export const featuresData = [
   }
 ];
 
+// src/data/mockData.js (add to the bottom)
+
+export const pricingData = [
+  {
+    id: "basic",
+    target: "For Individuals",
+    name: "Basic",
+    desc: "Perfect for small venues and individuals just starting out with event management.",
+    price: "$49",
+    features: [
+      "Basic Task Management",
+      "Team Collaboration",
+      "Basic Reporting",
+      "Real-Time Activity Feed",
+      "Email Support"
+    ],
+    isPopular: false,
+    buttonText: "Get Started"
+  },
+  {
+    id: "pro",
+    target: "For Startups",
+    name: "Pro",
+    desc: "Perfect for growing venues that need advanced features to boost productivity.",
+    price: "$99",
+    features: [
+      "Time Tracking",
+      "Advanced Reporting",
+      "Priority Levels",
+      "Subtasks & Checklists",
+      "Productivity Analytics"
+    ],
+    isPopular: true,
+    buttonText: "Get Started"
+  },
+  {
+    id: "enterprise",
+    target: "For Big Companies",
+    name: "Enterprise",
+    desc: "Perfect for large hotel chains and enterprises with complex project management needs.",
+    price: "$249",
+    features: [
+      "Custom Integrations",
+      "Customizable Dashboard",
+      "Unlimited Projects",
+      "Milestone Monitoring",
+      "Onboarding Assistance"
+    ],
+    isPopular: false,
+    buttonText: "Get Started"
+  }
+];
+
+// src/data/mockData.js (add to the bottom)
+
+export const testimonialsData = [
+  {
+    id: 1,
+    name: "Tyra Dhillon",
+    role: "Venue Manager",
+    text: "BanquetFlow is an absolute game-changer. Managing multiple halls used to be a nightmare of spreadsheets, but now we have everything connected in one place. It saves us hours every week.",
+    avatar: "https://i.pravatar.cc/150?u=1",
+  },
+  {
+    id: 2,
+    name: "Marvin McKinney",
+    role: "Catering Director",
+    text: "The best professional event management tool out there! The real-time updates between the floor staff and the kitchen have completely eliminated miscommunications during our large weddings.",
+    avatar: "https://i.pravatar.cc/150?u=2",
+  },
+  {
+    id: 3,
+    name: "Courtney Henry",
+    role: "Event Coordinator",
+    text: "I have crossed ways with many tools during my career, but BanquetFlow is by far the most intuitive. The drag-and-drop floor planning feature alone is worth the subscription.",
+    avatar: "https://i.pravatar.cc/150?u=3",
+  },
+  {
+    id: 4,
+    name: "Marx Hershey",
+    role: "Operations Lead",
+    text: "Just great. In a busy hospitality group, it solves a very critical problem we had with double-bookings. Now we have total clarity on our calendar and our payments.",
+    avatar: "https://i.pravatar.cc/150?u=4",
+  },
+  {
+    id: 5,
+    name: "Kathryn Murphy",
+    role: "Marketing Coordinator",
+    text: "As a long-time user who tried almost every other productivity tool, I can safely say BanquetFlow is the best you can get for the hospitality industry. Period.",
+    avatar: "https://i.pravatar.cc/150?u=5",
+  },
+  {
+    id: 6,
+    name: "Annette Black",
+    role: "President of Sales",
+    text: "Best for growing venues. As a director, I have been using this tool for about 2 years and their continuous improvement is mind-blowing. The financial dashboards are incredibly clear.",
+    avatar: "https://i.pravatar.cc/150?u=6",
+  }
+];
+
+// src/data/mockData.js (add to the bottom)
+
+export const footerData = {
+  quickLinks: [
+    { name: "Home", href: "#" },
+    { name: "User Stories", href: "#" },
+    { name: "FAQ", href: "#" },
+    { name: "Support", href: "#" },
+    { name: "Blog", href: "#" }
+  ],
+  support: [
+    { name: "Help Center", href: "#" },
+    { name: "Getting Started", href: "#" },
+    { name: "Contact Support", href: "#" },
+    { name: "Community Forums", href: "#" },
+    { name: "Documentation", href: "#" }
+  ],
+  contact: [
+    { icon: "mail", text: "hello@banquetflow.com" },
+    { icon: "phone", text: "(414) 687 - 5892" },
+    { icon: "map", text: "794 Mcallister St\nSan Francisco, 94102" }
+  ]
+};

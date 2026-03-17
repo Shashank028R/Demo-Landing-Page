@@ -7,9 +7,11 @@ import Pricing from "./components/Pricing";
 import Faq from "./components/Faq";
 import ScrollReveal from "./components/ScrollReveal";
 import Button from "./components/ui/Button";
+import Testimonials from "./components/Testimonials";
+import Footer from "./components/Footer";
 
 // Import ALL our dynamic data
-import { faqData, brandsData, featuresData, stepsData } from "../data/mockData";
+import { faqData, brandsData, featuresData, stepsData, pricingData, testimonialsData, footerData } from "../data/mockData";
 
 export default function Home() {
   return (
@@ -37,30 +39,25 @@ export default function Home() {
         <Steps data={stepsData} />
       </ScrollReveal>
 
-      {/* Pricing section */}
       <ScrollReveal delay={0.2}>
-        <Pricing />
+        <Testimonials data={testimonialsData} />
       </ScrollReveal>
 
-      {/* FAQ section WITH the data prop */}
+      {/* Pricing section */}
+      <ScrollReveal delay={0.2}>
+        <Pricing data={pricingData} />
+      </ScrollReveal>
+
+      {/* FAQ section */}
       <ScrollReveal delay={0.2}>
         <Faq data={faqData} />
       </ScrollReveal>
       
-      {/* Footer */}
+      {/* NEW Footer section replacing the old hardcoded HTML */}
       <ScrollReveal delay={0.2}>
-        <footer className="bg-bankio-dark text-white py-16 text-center mt-10 rounded-t-[3rem] mx-4 md:mx-8 mb-4">
-          <h2 className="text-3xl font-bold mb-6">Ready to Elevate Your Workflow Beyond?</h2>
-          
-          <Button variant="primary" className="mx-auto mb-12">
-            Start Your Free Trial
-          </Button>
-          
-          <div className="border-t border-white/10 pt-8 text-sm text-gray-400">
-            © {new Date().getFullYear()} BanquetFlow. All rights reserved.
-          </div>
-        </footer>
+        <Footer data={footerData} />
       </ScrollReveal>
+
     </main>
   );
 }
